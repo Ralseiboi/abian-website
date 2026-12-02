@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Abian Linux">
+  <title>Abian Linux</title>
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241344"/>
+      <stop offset="0.55" stop-color="#140B28"/>
+      <stop offset="1" stop-color="#08040F"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6D28D9"/>
+      <stop offset="0.45" stop-color="#A78BFA"/>
+      <stop offset="0.78" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.72" cy="0.22" r="0.85">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g transform="translate(0, 40)">
+    <rect x="10" y="10" width="240" height="240" rx="58" fill="url(#badge)"/>
+    <rect x="10" y="10" width="240" height="240" rx="58" fill="url(#halo)"/>
+    <rect x="10.75" y="10.75" width="238.5" height="238.5" rx="57.25" fill="none" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1.4"/>
+    <path d="M72 194 L116 80" stroke="url(#beam)" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M134 80 L178 194" stroke="url(#beam)" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M96 153 H158" stroke="url(#beam)" stroke-width="21" stroke-linecap="round" fill="none"/>
+    <circle cx="187" cy="63" r="6.5" fill="#A5F3FC"/>
+  </g>
+
+  <text x="330" y="168" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="96" font-weight="bold" letter-spacing="14" fill="#F5F3FF">ABIAN</text>
+  <text x="334" y="228" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="34" font-weight="normal" letter-spacing="20" fill="#22D3EE">LINUX</text>
+</svg>

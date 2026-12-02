@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Abian Linux logo">
+  <title>Abian Linux</title>
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241344"/>
+      <stop offset="0.55" stop-color="#140B28"/>
+      <stop offset="1" stop-color="#08040F"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6D28D9"/>
+      <stop offset="0.45" stop-color="#A78BFA"/>
+      <stop offset="0.78" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.72" cy="0.22" r="0.85">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#6D28D9" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#22D3EE" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="10" y="10" width="492" height="492" rx="118" fill="url(#badge)"/>
+  <rect x="10" y="10" width="492" height="492" rx="118" fill="url(#halo)"/>
+  <rect x="10.75" y="10.75" width="490.5" height="490.5" rx="117.25" fill="none" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1.5"/>
+
+  <g>
+    <path d="M148 396 L238 166" stroke="url(#beam)" stroke-width="56" stroke-linecap="round" fill="none"/>
+    <path d="M274 166 L364 396" stroke="url(#beam)" stroke-width="56" stroke-linecap="round" fill="none"/>
+    <path d="M198 312 H326" stroke="url(#beam)" stroke-width="44" stroke-linecap="round" fill="none"/>
+    <circle cx="384" cy="132" r="34" fill="url(#glow)"/>
+    <circle cx="384" cy="132" r="13" fill="#A5F3FC"/>
+  </g>
+</svg>

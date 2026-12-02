@@ -2,6 +2,8 @@
 
 Static, dependency-free site for the Abian Linux project.
 
+**Live:** <https://ralseiboi.github.io/abian-website/>
+
 ## Files
 
 ```
@@ -10,9 +12,12 @@ assets/css/style.css
 assets/js/app.js
 assets/img/abian-mark.svg
 assets/img/abian-lockup.svg
-abian-linux-1.2-x86_64.iso        (release artefact; symlinked from out/ in the repo)
 abian-linux-1.2-x86_64.iso.sha256
 ```
+
+The ISO itself is not committed. It is published as a GitHub Release asset and
+the download button points at
+`releases/latest/download/abian-linux-1.2-x86_64.iso`.
 
 ## Preview
 
@@ -26,10 +31,29 @@ Then visit <http://localhost:8080>.
 
 ## Publishing
 
-Upload the whole folder to any static host. The download button expects the
-ISO and its `.sha256` file to sit next to `index.html`; if you host the ISO on
-a CDN or object store, change the two download links in the Download section
-and the SHA-256 text to match.
+The site is served by GitHub Pages from the `main` branch root:
+
+```sh
+git add -A
+git commit -m "Update site"
+git push
+```
+
+Pages rebuilds automatically in under a minute.
+
+Releases are published separately, so the repository stays small:
+
+```sh
+gh release create v1.2 \
+  --repo Ralseiboi/abian-website \
+  --title "Abian Linux 1.2 — Aurora" \
+  --notes "..." \
+  /home/builder/abian-linux/out/abian-linux-1.2-x86_64.iso \
+  /home/builder/abian-linux/out/abian-linux-1.2-x86_64.iso.sha256
+```
+
+Keep the ISO filename identical across releases: the download button uses the
+`/releases/latest/download/<filename>` shortcut.
 
 The current release is **1.2 “Aurora”**:
 

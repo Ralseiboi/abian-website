@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abian Linux — Arch-based. Plasma 6. Gaming ready.</title>
-<meta name="description" content="Abian Linux is a fast, polished Arch-based desktop with KDE Plasma 6, a graphical installer, automatic GPU setup, and a first-class gaming stack. Download 1.2 Aurora.">
+<meta name="description" content="Abian Linux is a fast, polished Arch-based desktop with KDE Plasma 6, a graphical installer, automatic GPU setup, and a first-class gaming stack. Update to 1.25 Aurora in place.">
 <meta name="theme-color" content="#06030d">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
@@ -43,14 +43,15 @@
       <a href="#features">Features</a>
       <a href="#inside">Inside</a>
       <a href="#download">Download</a>
+      <a href="#update">Update</a>
       <a href="#boot">Boot guide</a>
       <a href="#faq">FAQ</a>
     </nav>
 
     <div class="nav-actions">
-      <a class="btn btn-small btn-primary" href="#download">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-        Download 1.2
+      <a class="btn btn-small btn-primary" href="#update">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
+        Update to 1.25
       </a>
       <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -67,7 +68,7 @@
       <div class="hero-copy">
         <p class="eyebrow reveal">
           <span class="pulse-dot"></span>
-          Arch-based · KDE Plasma 6 · Version 1.2 “Aurora”
+          Arch-based · KDE Plasma 6 · Version 1.25 “Aurora”
         </p>
         <h1 class="reveal" style="--d:.05s">
           A desktop that<br>
@@ -79,18 +80,18 @@
           first boot. No telemetry. No lock-in. Just your machine, underway.
         </p>
         <div class="hero-actions reveal" style="--d:.19s">
-          <a class="btn btn-primary btn-lg" href="#download">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-            Download 1.2 Aurora
+          <a class="btn btn-primary btn-lg" href="#update">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
+            Update to 1.25 Aurora
           </a>
-          <a class="btn btn-ghost btn-lg" href="#boot">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
-            Boot from Windows
+          <a class="btn btn-ghost btn-lg" href="#download">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download ISO
           </a>
         </div>
         <ul class="hero-meta reveal" style="--d:.26s">
-          <li>2.0 GiB ISO</li>
-          <li>UEFI + BIOS</li>
+          <li>Update from 1.2</li>
+          <li>One reboot</li>
           <li>Free &amp; open source</li>
         </ul>
       </div>
@@ -104,7 +105,7 @@
           <div class="window-bar">
             <span class="window-dots"><i></i><i></i><i></i></span>
             <span class="window-title">Abian Installer</span>
-            <span class="window-tag">1.2</span>
+            <span class="window-tag">1.25</span>
           </div>
           <div class="installer-body">
             <div class="installer-head">
@@ -227,6 +228,33 @@
           <p>ext4 or Btrfs, your accounts, your hostname, your apps. No telemetry and no account required.</p>
           <span class="feature-tag">MIT-licensed project</span>
         </article>
+
+        <article class="feature-card tilt reveal" style="--d:.26s">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m8 10 2-2 2 4 2-6 2 4"/></svg>
+          </div>
+          <h3>Abian boot splash</h3>
+          <p>A quiet Plymouth splash with the Abian mark, from the live ISO through every installed system.</p>
+          <span class="feature-tag">Uses quiet splash</span>
+        </article>
+
+        <article class="feature-card tilt reveal" style="--d:.3s">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 8-4 8 4-8 4Z"/><path d="m4 12 8 4 8-4"/><path d="m4 17 8 4 8-4"/></svg>
+          </div>
+          <h3>Fastfetch, branded</h3>
+          <p>A custom Abian logo, colours and system summary. Run <code>abian fetch</code>, plain <code>fastfetch</code>, or open a login shell.</p>
+          <span class="feature-tag">fastfetch compatible</span>
+        </article>
+
+        <article class="feature-card tilt reveal" style="--d:.34s">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
+          </div>
+          <h3>Update in place</h3>
+          <p><code>sudo abian update</code> moves an existing install to the latest release without repartitioning.</p>
+          <span class="feature-tag">1.2 → 1.25 supported</span>
+        </article>
       </div>
     </div>
   </section>
@@ -262,7 +290,7 @@
             <span class="window-tag">zsh</span>
           </div>
           <pre class="code-body"><code><span class="c-dim">$</span> cat /etc/abian-release
-<span class="c-accent">Abian Linux 1.2 “Aurora”</span>
+<span class="c-accent">Abian Linux 1.25 “Aurora”</span>
 <span class="c-dim">$</span> pacman -Q linux plasma-desktop
 linux <span class="c-ok">7.3.6.arch1-2</span>
 plasma-desktop <span class="c-ok">6.x</span>
@@ -283,21 +311,27 @@ plasma-desktop <span class="c-ok">6.x</span>
     <div class="shell">
       <header class="section-head">
         <p class="eyebrow reveal"><span class="pulse-dot"></span>Download</p>
-        <h2 class="reveal" style="--d:.05s">Abian Linux <span class="grad-text">1.2 “Aurora”</span></h2>
+        <h2 class="reveal" style="--d:.05s">Install Abian, <span class="grad-text">then update to 1.25.</span></h2>
         <p class="section-lead reveal" style="--d:.1s">
-          One ISO for UEFI and BIOS. Boot it, try the live desktop, then install
-          with the graphical installer.
+          1.25 is delivered as an in-place update, so there is no new ISO to
+          download for existing systems. New installs start from the 1.2 base
+          image below and run the update once.
         </p>
       </header>
 
+      <div class="callout reveal" style="--d:.06s">
+        <h4>Already installed?</h4>
+        <p>You can skip this download entirely — <a href="#update">update your system in place</a> instead.</p>
+      </div>
+
       <div class="download-panel glass reveal" style="--d:.08s">
         <div class="download-main">
-          <div class="release-badge">Latest release</div>
+          <div class="release-badge">Base image · fresh installs</div>
           <h3>abian-linux-1.2-x86_64.iso</h3>
           <p class="download-desc">
             Arch-based live image with KDE Plasma 6, the Abian Installer and
-            automatic GPU detection. Package downloads require an internet
-            connection during installation.
+            automatic GPU detection. Install it, then run the 1.25 update to get
+            the new splash, fastfetch branding and updater.
           </p>
 
           <dl class="release-facts">
@@ -310,17 +344,19 @@ plasma-desktop <span class="c-ok">6.x</span>
           </dl>
 
           <div class="release-notes">
-            <h4>What’s new in 1.2</h4>
+            <h4>What the 1.25 update adds</h4>
             <ul>
-              <li>Package keyrings are initialized and populated in the live session and the target system, so signature verification works from the first install.</li>
-              <li>Automatic GPU detection: NVIDIA open driver, AMD/Intel Vulkan, and 32-bit gaming libraries.</li>
-              <li>Installer reliability: safer disk cleanup, clearer command errors, and a live progress log.</li>
+              <li><strong>Custom boot splash</strong> — Plymouth now runs on the live ISO and on every installed system, with the Abian mark and a quiet, faster-feeling boot.</li>
+              <li><strong>Fastfetch branding</strong> — a custom Abian logo, Aurora colours and a curated system summary. Plain <code>fastfetch</code> is branded, or run <code>abian fetch</code>.</li>
+              <li><strong>In-place updates</strong> — <code>sudo abian update</code> upgrades an existing Abian install (1.2 → 1.25) without repartitioning and keeps a backup of every config it changes.</li>
+              <li><strong>Slight optimization</strong> — quieter kernel output, <code>nowatchdog</code>, tuned sysctl defaults and a leaner live image.</li>
             </ul>
+            <p class="release-note-foot">Installing fresh? Start from this 1.2 image, then <a href="#update">run the 1.25 update</a>.</p>
           </div>
         </div>
 
         <aside class="download-side">
-          <a class="btn btn-primary btn-block btn-lg" href="https://github.com/Ralseiboi/abian-website/releases/latest/download/abian-linux-1.2-x86_64.iso">
+          <a class="btn btn-primary btn-block btn-lg" href="https://github.com/Ralseiboi/abian-website/releases/download/v1.2/abian-linux-1.2-x86_64.iso" download>
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
             Download ISO
           </a>
@@ -367,6 +403,82 @@ plasma-desktop <span class="c-ok">6.x</span>
           <p class="requirements">
             <strong>You’ll need:</strong> a 64-bit PC, 4 GB RAM (8 GB recommended),
             25 GB of disk space, and an internet connection for the installer.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= UPDATE ================= -->
+  <section class="section" id="update">
+    <div class="shell">
+      <header class="section-head">
+        <p class="eyebrow reveal"><span class="pulse-dot"></span>Updates</p>
+        <h2 class="reveal" style="--d:.05s">Already on Abian?<br><span class="grad-text">Update in place.</span></h2>
+        <p class="section-lead reveal" style="--d:.1s">
+          1.25 upgrades any earlier Abian install without reinstalling. The
+          updater installs the release packages, enables the Abian boot splash,
+          adds the fastfetch branding and rebuilds the initramfs. Your files in
+          <code>/home</code> are never touched, and every config it changes is
+          backed up first.
+        </p>
+      </header>
+
+      <div class="download-panel glass reveal" style="--d:.08s">
+        <div class="download-main">
+          <div class="release-badge">1.2 → 1.25</div>
+          <h3>One bootstrap, then one command</h3>
+          <p class="download-desc">
+            1.2 predates the updater, so run this one-time bootstrap in a
+            terminal. It downloads the update bundle, verifies its SHA-256 and
+            every package inside it, installs <code>abian-update</code> and
+            applies 1.25. After that, <code>sudo abian update</code> handles
+            future releases.
+          </p>
+
+          <div class="snippet">
+            <code id="update-code-download">curl -fLO https://github.com/Ralseiboi/abian-website/releases/download/v1.25/abian-update.sh</code>
+            <button class="copy-btn" type="button" data-copy-target="#update-code-download" aria-label="Copy download command"><span>Copy</span></button>
+          </div>
+          <div class="snippet">
+            <code id="update-code-main">sudo bash abian-update.sh</code>
+            <button class="copy-btn" type="button" data-copy-target="#update-code-main" aria-label="Copy update command"><span>Copy</span></button>
+          </div>
+
+          <dl class="release-facts">
+            <div><dt>From</dt><dd>1.2 “Aurora”</dd></div>
+            <div><dt>To</dt><dd>1.25 “Aurora”</dd></div>
+            <div><dt>Downtime</dt><dd>One reboot</dd></div>
+            <div><dt>Data</dt><dd><code>/home</code> untouched</dd></div>
+          </dl>
+
+          <div class="checksum">
+            <p class="mini-label">Bundle SHA-256</p>
+            <code id="bundle-sha256">4a46a1a1ddef9ff4074e0ce2e9253bb3e94b1bfad6e28f842f594b3f72f81453</code>
+            <button class="copy-btn" type="button" data-copy-target="#bundle-sha256" aria-label="Copy bundle SHA-256 checksum">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <div class="snippet">
+            <code id="bundle-verify">sha256sum -c abian-1.25-update.tar.zst.sha256</code>
+            <button class="copy-btn" type="button" data-copy-target="#bundle-verify" aria-label="Copy bundle verification command"><span>Copy</span></button>
+          </div>
+        </div>
+
+        <aside class="download-side">
+          <h4>Other ways to update</h4>
+          <ul class="check-list">
+            <li><strong>Check first</strong><span><code>abian update --check</code> shows installed and target versions.</span></li>
+            <li><strong>Offline bundle</strong><span>Download <a href="https://github.com/Ralseiboi/abian-website/releases/download/v1.25/abian-1.25-update.tar.zst">abian-1.25-update.tar.zst</a>, then <code>sudo abian-update --bundle ~/Downloads/abian-1.25-update.tar.zst</code>.</span></li>
+            <li><strong>Full Arch sync too</strong><span><code>sudo abian update --system</code> runs <code>pacman -Syu</code> first.</span></li>
+            <li><strong>Already on 1.25?</strong><span><code>sudo abian update</code> reports that the system is up to date and checks for newer releases.</span></li>
+          </ul>
+          <p class="requirements">
+            <strong>Note:</strong> Arch repository signature verification stays
+            enabled. The bundle and every package are checked against SHA-256.
+            The updater never repartitions and never edits your home directory.
           </p>
         </aside>
       </div>
@@ -438,14 +550,14 @@ plasma-desktop <span class="c-ok">6.x</span>
                 <div class="timeline-body">
                   <h3>Import the ISO</h3>
                   <p>Open <code>grub2win.exe</code> → <strong>Manage Boot Menu</strong> → click the <strong>ISO</strong> button → select <code>abian-linux-1.2-x86_64.iso</code>. Grub2Win scans the image and creates an entry.</p>
-                  <p>If the generated entry does not boot, replace its code with the custom entry below. Use <strong>Add A New Entry → OS Type: custom code</strong>, paste the snippet, and set the title to <em>Abian Linux 1.2</em>.</p>
+                  <p>If the generated entry does not boot, replace its code with the custom entry below. Use <strong>Add A New Entry → OS Type: custom code</strong>, paste the snippet, and set the title to <em>Abian Linux 1.25</em>.</p>
                 </div>
               </li>
               <li class="reveal">
                 <div class="timeline-num">6</div>
                 <div class="timeline-body">
                   <h3>Apply, reboot, choose Abian</h3>
-                  <p>Click <strong>Apply</strong>, then <strong>OK</strong>, and restart. Pick <strong>Abian Linux 1.2</strong> from the Grub2Win menu. The live desktop starts in RAM — nothing on your Windows drive is changed until you run the installer.</p>
+                  <p>Click <strong>Apply</strong>, then <strong>OK</strong>, and restart. Pick <strong>Abian Linux 1.25</strong> from the Grub2Win menu. The live desktop starts in RAM — nothing on your Windows drive is changed until you run the installer.</p>
                 </div>
               </li>
             </ol>
@@ -597,7 +709,15 @@ initrd (loop)/abian/boot/x86_64/initramfs-linux.img</code></pre>
         </details>
         <details>
           <summary>How do I update?</summary>
-          <p>Open a terminal and run <code>sudo pacman -Syu</code>. Abian follows Arch’s rolling release, so there is no version upgrade to reinstall.</p>
+          <p>On a 1.2 install, run the one-time bootstrap (see <a href="#update">How to update</a>), then use <code>sudo abian update</code> for later releases. Add the Abian repository or run the bundled update for the release packages, and use <code>sudo pacman -Syu</code> to follow Arch’s rolling repositories. The updater backs up every config it changes.</p>
+        </details>
+        <details>
+          <summary>What is new in 1.25?</summary>
+          <p>An Abian Plymouth boot splash (live ISO and installed systems), branded fastfetch output via <code>abian fetch</code>, the <code>abian update</code> command for in-place release upgrades, and small boot/desktop optimizations.</p>
+        </details>
+        <details>
+          <summary>Can I update without reinstalling?</summary>
+          <p>Yes. Run the bootstrap (or <code>sudo abian update</code> on newer systems) to upgrade an existing Abian install to 1.25. No disk is repartitioned and <code>/home</code> is untouched.</p>
         </details>
       </div>
     </div>
@@ -609,10 +729,10 @@ initrd (loop)/abian/boot/x86_64/initramfs-linux.img</code></pre>
       <div class="cta-panel glass reveal">
         <img src="assets/img/abian-mark.svg" alt="" width="72" height="72">
         <h2>Your desktop, <span class="grad-text">underway.</span></h2>
-        <p>Download Abian 1.2 “Aurora” and boot it from Windows in a few minutes.</p>
+        <p>Update Abian 1.25 “Aurora” in place — or download the 1.2 ISO and install fresh.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="#download">Download the ISO</a>
-          <a class="btn btn-ghost btn-lg" href="#boot">Read the boot guide</a>
+          <a class="btn btn-primary btn-lg" href="#update">Update to 1.25</a>
+          <a class="btn btn-ghost btn-lg" href="#download">Download the ISO</a>
         </div>
       </div>
     </div>
@@ -629,7 +749,7 @@ initrd (loop)/abian/boot/x86_64/initramfs-linux.img</code></pre>
         <span class="sr-only">— home</span>
       </a>
       <p>A fast, polished Arch-based desktop. Built to be yours from the first boot.</p>
-      <p class="footer-version">Version 1.2 “Aurora” · December 2026</p>
+      <p class="footer-version">Version 1.25 “Aurora” · December 2026</p>
     </div>
 
     <nav class="footer-links" aria-label="Footer">
@@ -641,6 +761,7 @@ initrd (loop)/abian/boot/x86_64/initramfs-linux.img</code></pre>
       </div>
       <div>
         <h3>Help</h3>
+        <a href="#update">Updating Abian</a>
         <a href="#boot">Grub2Win guide</a>
         <a href="#boot">USB guide</a>
         <a href="#faq">FAQ</a>

@@ -1280,6 +1280,32 @@ kbd {
   background: linear-gradient(135deg, var(--violet-2), var(--cyan));
 }
 
+.release-note-foot {
+  margin-top: 14px;
+  color: var(--muted-2);
+  font-size: 0.86rem;
+}
+
+.release-note-foot a {
+  color: var(--cyan-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.download-side h4 {
+  margin-bottom: 2px;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--violet-2);
+}
+
+.check-list a {
+  color: var(--cyan-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .download-side {
   display: flex;
   flex-direction: column;

@@ -356,7 +356,7 @@ plasma-desktop <span class="c-ok">6.x</span>
         </div>
 
         <aside class="download-side">
-          <a class="btn btn-primary btn-block btn-lg" href="https://github.com/Ralseiboi/abian-website/releases/download/v1.2/abian-linux-1.2-x86_64.iso" download>
+          <a class="btn btn-primary btn-block btn-lg" href="abian-linux-1.2-x86_64.iso" download>
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
             Download ISO
           </a>
@@ -418,9 +418,9 @@ plasma-desktop <span class="c-ok">6.x</span>
         <p class="section-lead reveal" style="--d:.1s">
           1.25 upgrades any earlier Abian install without reinstalling. The
           updater installs the release packages, enables the Abian boot splash,
-          adds the fastfetch branding and rebuilds the initramfs. Your files in
-          <code>/home</code> are never touched, and every config it changes is
-          backed up first.
+          adds the fastfetch branding (the new Abian “A” logo) and rebuilds the
+          initramfs. Your files in <code>/home</code> are never touched, and
+          every config it changes is backed up first.
         </p>
       </header>
 
@@ -454,7 +454,7 @@ plasma-desktop <span class="c-ok">6.x</span>
 
           <div class="checksum">
             <p class="mini-label">Bundle SHA-256</p>
-            <code id="bundle-sha256">4a46a1a1ddef9ff4074e0ce2e9253bb3e94b1bfad6e28f842f594b3f72f81453</code>
+            <code id="bundle-sha256">541158507a18eba6b67a4c420a83896e8032543d50831e0af114a867a6971c62</code>
             <button class="copy-btn" type="button" data-copy-target="#bundle-sha256" aria-label="Copy bundle SHA-256 checksum">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <span>Copy</span>
@@ -473,7 +473,7 @@ plasma-desktop <span class="c-ok">6.x</span>
             <li><strong>Check first</strong><span><code>abian update --check</code> shows installed and target versions.</span></li>
             <li><strong>Offline bundle</strong><span>Download <a href="https://github.com/Ralseiboi/abian-website/releases/download/v1.25/abian-1.25-update.tar.zst">abian-1.25-update.tar.zst</a>, then <code>sudo abian-update --bundle ~/Downloads/abian-1.25-update.tar.zst</code>.</span></li>
             <li><strong>Full Arch sync too</strong><span><code>sudo abian update --system</code> runs <code>pacman -Syu</code> first.</span></li>
-            <li><strong>Already on 1.25?</strong><span><code>sudo abian update</code> reports that the system is up to date and checks for newer releases.</span></li>
+            <li><strong>Already on 1.25?</strong><span><code>sudo abian update</code> re-applies package revisions in place. Installs from before revision 2 can refresh once with <code>sudo abian-update --force</code>.</span></li>
           </ul>
           <p class="requirements">
             <strong>Note:</strong> Arch repository signature verification stays

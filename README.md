@@ -12,12 +12,12 @@ assets/css/style.css
 assets/js/app.js
 assets/img/abian-mark.svg
 assets/img/abian-lockup.svg
-abian-linux-1.2-x86_64.iso.sha256
+abian-linux-1.3-x86_64.iso.sha256
 ```
 
 The ISO itself is not committed. It is published as a GitHub Release asset and
 the download button points at
-`releases/latest/download/abian-linux-1.2-x86_64.iso`.
+`releases/latest/download/abian-linux-1.3-x86_64.iso`.
 
 ## Preview
 
@@ -44,22 +44,22 @@ Pages rebuilds automatically in under a minute.
 Releases are published separately, so the repository stays small:
 
 ```sh
-gh release create v1.2 \
+gh release create v1.3 \
   --repo Ralseiboi/abian-website \
-  --title "Abian Linux 1.2 — Aurora" \
+  --title "Abian Linux 1.3 — Eclipse" \
   --notes "..." \
-  /home/builder/abian-linux/out/abian-linux-1.2-x86_64.iso \
-  /home/builder/abian-linux/out/abian-linux-1.2-x86_64.iso.sha256
+  /home/builder/abian-linux/out/abian-linux-1.3-x86_64.iso \
+  /home/builder/abian-linux/out/abian-linux-1.3-x86_64.iso.sha256
 ```
 
 Keep the ISO filename identical across releases: the download button uses the
 `/releases/latest/download/<filename>` shortcut.
 
-The current release is **1.2 “Aurora”**:
+The current release is **1.3 “Eclipse”**:
 
-- File: `abian-linux-1.2-x86_64.iso`
-- Size: 2,138,079,232 bytes (2.0 GiB)
-- SHA-256: `c2b144187a2be8129419962c64fff2bdc709bbd3a49ddfc159cad93b6323805b`
+- File: `abian-linux-1.3-x86_64.iso`
+- Size: 2,142,371,840 bytes (2.0 GiB)
+- SHA-256: `74da55d87fef558478ef24cb84b9d33dc523287b3bef2fcb115a65e6bfe8817a`
 
 ## Notes
 

@@ -2111,6 +2111,10 @@ kbd {
   margin-bottom: 46px;
 }
 
+.build-grid {
+  align-items: start;
+}
+
 .build-head {
   display: flex;
   flex-wrap: wrap;

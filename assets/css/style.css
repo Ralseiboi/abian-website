@@ -2092,3 +2092,125 @@ kbd {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Build Library
+   ========================================================================== */
+
+.build-subhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 22px;
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+}
+
+.build-subhead + .feature-grid {
+  margin-bottom: 46px;
+}
+
+.build-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.build-version {
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.build-codename {
+  color: var(--cyan-2);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.build-status {
+  padding: 4px 10px;
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  border-radius: 999px;
+  background: rgba(251, 191, 36, 0.07);
+  color: #fcd34d;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.build-status-inline {
+  margin-left: auto;
+}
+
+.build-desc {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.build-facts {
+  display: grid;
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.build-facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 7px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.build-facts dt {
+  color: var(--muted-2);
+  font-size: 0.78rem;
+}
+
+.build-facts dd {
+  color: var(--text);
+  font-size: 0.82rem;
+  text-align: right;
+}
+
+.build-links {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.build-links a {
+  color: var(--cyan-2);
+  font-size: 0.86rem;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.build-links a:hover {
+  border-bottom-color: currentColor;
+}
+
+.build-note {
+  margin-top: 16px;
+  color: #fcd34d;
+  font-family: var(--mono);
+  font-size: 0.76rem;
+}
+
+.build-card-soon {
+  border-style: dashed;
+}
+
+.build-comet {
+  margin-top: 4px;
+}

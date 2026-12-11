@@ -431,17 +431,18 @@ plasma-desktop <span class="c-ok">6.x</span>
 
       <h3 class="build-subhead reveal">
         Comet Build
-        <span class="build-status">In development · Abian 1.4</span>
+        <span class="build-status build-status-live">Preview available</span>
       </h3>
       <div class="download-panel glass build-comet reveal" style="--d:.08s">
         <div class="download-main">
-          <div class="release-badge">Lightweight edition</div>
+          <div class="release-badge">Lightweight · separate track</div>
           <h3>Abian Comet</h3>
           <p class="download-desc">
             A lighter Abian for lower-end PCs: a trimmed XFCE session, zram swap
             instead of a swap partition, fewer background services, and the same
             installer — including optional gaming packages where the hardware
-            can handle them.
+            can handle them. Comet has its own release track, separate from the
+            main Abian line.
           </p>
           <dl class="release-facts">
             <div><dt>Desktop</dt><dd>XFCE (trimmed)</dd></div>
@@ -451,16 +452,19 @@ plasma-desktop <span class="c-ok">6.x</span>
           </dl>
         </div>
         <aside class="download-side">
-          <h4>Status</h4>
+          <h4>Preview download</h4>
           <ul class="check-list">
-            <li><strong>Build system</strong><span>Ready: <code>./build.sh --edition comet</code>.</span></li>
-            <li><strong>Installer</strong><span>Installs the Comet desktop set and writes zram configuration.</span></li>
-            <li><strong>ISO</strong><span>Not published yet. It will appear here only after a verified build.</span></li>
+            <li><strong>ISO</strong><span>Abian Comet 1.31 · 1.74 GiB · BIOS + UEFI</span></li>
+            <li><strong>Track</strong><span>Separate from the main Abian release line.</span></li>
+            <li><strong>Checksum</strong><span>SHA-256 is published next to the ISO.</span></li>
           </ul>
+          <a class="btn btn-primary build-download" href="https://github.com/Ralseiboi/abian-website/releases/download/comet-1.31/abian-comet-1.31-x86_64.iso" download>Download Comet</a>
+          <a class="btn btn-ghost build-download" href="https://github.com/Ralseiboi/abian-website/releases/download/comet-1.31/abian-comet-1.31-x86_64.iso.sha256" download>SHA-256 checksum</a>
           <p class="requirements">
-            <strong>Honest status:</strong> the Comet profile and installer
-            support exist, but no Comet ISO has been published. No download link
-            is shown until there is a file to verify.
+            <strong>Preview build:</strong> zstd SquashFS and no update bundle yet.
+            The live session and installer were boot-tested; a full installation
+            has not been run against this image. See the
+            <a href="https://github.com/Ralseiboi/abian-website/releases/tag/comet-1.31">release notes</a>.
           </p>
         </aside>
       </div>

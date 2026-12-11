@@ -2218,3 +2218,29 @@ kbd {
 .build-comet {
   margin-top: 4px;
 }
+
+.build-status-live {
+  border-color: rgba(52, 211, 153, 0.3);
+  background: rgba(52, 211, 153, 0.08);
+  color: var(--ok);
+}
+
+.build-download {
+  width: 100%;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.build-download + .build-download {
+  margin-top: 8px;
+}
+
+.build-comet .requirements a {
+  color: var(--cyan-2);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.build-comet .requirements a:hover {
+  border-bottom-color: currentColor;
+}

@@ -16,8 +16,9 @@ abian-linux-1.3-x86_64.iso.sha256
 ```
 
 The ISO itself is not committed. It is published as a GitHub Release asset and
-the download button points at
-`releases/latest/download/abian-linux-1.3-x86_64.iso`.
+the download button points at the release tag directly, so other releases
+(such as Comet) can hold `latest` without breaking the 1.3 download:
+`releases/download/v1.3/abian-linux-1.3-x86_64.iso`.
 
 ## Preview
 
@@ -52,8 +53,10 @@ gh release create v1.3 \
   /home/builder/abian-linux/out/abian-linux-1.3-x86_64.iso.sha256
 ```
 
-Keep the ISO filename identical across releases: the download button uses the
-`/releases/latest/download/<filename>` shortcut.
+Keep the ISO filename identical across releases and update the version in the
+download URLs when a new main-line ISO ships. The links are pinned to the tag
+(`/releases/download/v1.3/<filename>`) rather than `/releases/latest`, because
+`latest` can point at another product line such as Comet.
 
 The current release is **1.3 “Eclipse”**:
 
